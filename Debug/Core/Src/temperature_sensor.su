@@ -1,0 +1,2 @@
+../Core/Src/temperature_sensor.c:5:10:init_temperature_sensor	16	static
+../Core/Src/temperature_sensor.c:12:7:read_temperature_c	32	static

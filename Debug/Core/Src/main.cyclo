@@ -1,0 +1,10 @@
+../Core/Src/main.c:78:5:main	1
+../Core/Src/main.c:165:6:SystemClock_Config	3
+../Core/Src/main.c:209:13:MX_ADC_Init	3
+../Core/Src/main.c:264:13:MX_TIM2_Init	4
+../Core/Src/main.c:309:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:342:13:MX_GPIO_Init	1
+../Core/Src/main.c:393:6:StartDefaultTask	1
+../Core/Src/main.c:411:6:StartTask02	1
+../Core/Src/main.c:429:6:StartTask03	1
+../Core/Src/main.c:444:6:Error_Handler	1

@@ -1,0 +1,4 @@
+../Core/Src/tasks.c:20:6:tasks_create	128	static
+../Core/Src/tasks.c:48:13:TaskMeasureDistance	24	static
+../Core/Src/tasks.c:68:13:TaskMeasureTemperature	24	static
+../Core/Src/tasks.c:87:13:TaskAlarm	40	static

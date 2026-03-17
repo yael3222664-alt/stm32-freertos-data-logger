@@ -1,0 +1,5 @@
+../Core/Src/mutex.c:6:6:mutex_init	8	static
+../Core/Src/mutex.c:12:6:lock_dist	8	static
+../Core/Src/mutex.c:13:6:unlock_dist	8	static
+../Core/Src/mutex.c:15:6:lock_temp	8	static
+../Core/Src/mutex.c:16:6:unlock_temp	8	static

@@ -1,0 +1,4 @@
+../Core/Src/tasks.c:20:6:tasks_create	1
+../Core/Src/tasks.c:48:13:TaskMeasureDistance	2
+../Core/Src/tasks.c:68:13:TaskMeasureTemperature	2
+../Core/Src/tasks.c:87:13:TaskAlarm	8
